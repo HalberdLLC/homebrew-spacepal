@@ -1,6 +1,6 @@
 cask "spacepal" do
-  version "1.2.33"
-  sha256 "b05fa965e295362159078e27fd1b6ca84aceded2ee5ccb408246b29a2a56b952"
+  version "1.2.34"
+  sha256 "781c883d08a7394285745f0846eb696b7368b31433e5661c22c0e406b590a6fe"
 
   url "https://getspacepal.com/downloads/Spacepal-#{version}.zip"
   name "Spacepal"
